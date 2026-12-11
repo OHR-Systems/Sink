@@ -36,5 +36,12 @@
       "database_id": "ef964055-65bf-4b78-b109-ac9c9290ae62",
       "migrations_dir": "drizzle"
     }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "R2",
+      "preview_bucket_name": "sink",
+      "bucket_name": "sink"
+    }
   ]
 }
